@@ -8,6 +8,7 @@ leetcode solutions
 | ------- |
 | [0011-container-with-most-water](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0041-first-missing-positive](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0414-third-maximum-number](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
@@ -78,4 +79,8 @@ leetcode solutions
 |  |
 | ------- |
 | [0414-third-maximum-number](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
+## Binary Search
+|  |
+| ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 <!---LeetCode Topics End-->
