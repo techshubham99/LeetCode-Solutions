@@ -83,4 +83,8 @@ leetcode solutions
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
