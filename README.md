@@ -17,6 +17,7 @@ leetcode solutions
 | [0739-daily-temperatures](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [0941-valid-mountain-array](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0941-valid-mountain-array) |
 | [1089-duplicate-zeros](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1089-duplicate-zeros) |
+| [1732-find-the-highest-altitude](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
 ## Hash Table
 |  |
@@ -92,4 +93,5 @@ leetcode solutions
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
+| [1732-find-the-highest-altitude](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
