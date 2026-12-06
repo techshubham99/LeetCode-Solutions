@@ -36,6 +36,7 @@ leetcode solutions
 | [0496-next-greater-element-i](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -47,6 +48,7 @@ leetcode solutions
 | ------- |
 | [0020-valid-parentheses](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0065-valid-number](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0065-valid-number) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
