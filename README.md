@@ -50,6 +50,7 @@ leetcode solutions
 | ------- |
 | [0020-valid-parentheses](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0065-valid-number](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0065-valid-number) |
+| [0392-is-subsequence](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
@@ -61,6 +62,7 @@ leetcode solutions
 | [0011-container-with-most-water](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0141-linked-list-cycle](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0234-palindrome-linked-list](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
+| [0392-is-subsequence](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [1089-duplicate-zeros](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1089-duplicate-zeros) |
 ## Greedy
 |  |
@@ -105,4 +107,8 @@ leetcode solutions
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0682-baseball-game) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
