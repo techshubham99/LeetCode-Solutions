@@ -14,6 +14,7 @@ leetcode solutions
 | [0485-max-consecutive-ones](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
+| [0682-baseball-game](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [0941-valid-mountain-array](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0941-valid-mountain-array) |
@@ -35,6 +36,7 @@ leetcode solutions
 | [0234-palindrome-linked-list](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
+| [0682-baseball-game](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
@@ -99,4 +101,8 @@ leetcode solutions
 | ------- |
 | [0724-find-pivot-index](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [1732-find-the-highest-altitude](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1732-find-the-highest-altitude) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
