@@ -1,8 +1,34 @@
 class Solution:
     def thirdMax(self, nums: list[int]) -> int:
-        unique = sorted(set(nums), reverse = True)
+        
+        first = None
+        second = None
+        third = None
 
-        if len(unique) >=3:
-            return unique[2]
+        for num in nums:
+             # 1. ignore duplicate
+             if num == first or num == second or num == third:
+                continue
 
-        return unique[0]
+            # 2. First maximum update
+             if first is None or num > first:
+                third = second
+                second = first
+                first = num
+
+            # 3. Second maximum update
+             elif second is None or num > second:
+                third = second 
+                second = num
+
+
+            # 4. Third maximum update
+             elif third is None or num > third:
+                third = num
+
+        # Return third  max if available
+        if third is not None:
+            return third
+
+        # otherwise return first
+        return first
