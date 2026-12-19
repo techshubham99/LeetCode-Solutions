@@ -12,4 +12,3 @@ class Solution:
             left = left + nums[i]
 
         return -1
-
