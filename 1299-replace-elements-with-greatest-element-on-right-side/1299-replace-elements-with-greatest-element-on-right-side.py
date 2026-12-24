@@ -3,10 +3,7 @@ class Solution:
         maximum = -1
 
         for i in range(len(arr) -1 , -1 ,-1):
-            temp = arr[i]
-
-            arr[i] = maximum
-            maximum = max(maximum , temp)
+            arr[i] , maximum = maximum, max(maximum,arr[i])
 
         
         return arr
