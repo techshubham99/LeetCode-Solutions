@@ -25,6 +25,7 @@ leetcode solutions
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1732-find-the-highest-altitude](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/techshubham99/LeetCode-Solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Hash Table
 |  |
 | ------- |
@@ -59,6 +60,7 @@ leetcode solutions
 | [0065-valid-number](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0065-valid-number) |
 | [0392-is-subsequence](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/techshubham99/LeetCode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/techshubham99/LeetCode-Solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -136,4 +138,8 @@ leetcode solutions
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/techshubham99/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
+## String Matching
+|  |
+| ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/techshubham99/LeetCode-Solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 <!---LeetCode Topics End-->
